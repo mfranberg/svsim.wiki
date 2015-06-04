@@ -5,7 +5,7 @@ Welcome to the svsim wiki!
  
  - [simulate a reference genome](https://github.com/mfranberg/svsim/wiki/Simulate-genome)
  - [specify structural variations in a bed like format](https://github.com/mfranberg/svsim/wiki/Specify-structural-variants)
- - simulate donor genome with the structural variants
+ - [simulate donor genome with the structural variants](https://github.com/mfranberg/svsim/wiki/Create-donor-contigs)
  - generate reads donor genome
  - map donor reads back to reference genome
  - use your favourite sv caller and compare results
