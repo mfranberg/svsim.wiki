@@ -4,7 +4,7 @@ Welcome to the svsim wiki!
 ## Workflow
  
  - [simulate a reference genome](https://github.com/mfranberg/svsim/wiki/Simulate-genome)
- - specify structural variations in a bed like format (see [specifying structural variations]())
+ - [specify structural variations in a bed like format](https://github.com/mfranberg/svsim/wiki/Specify-structural-variants)
  - simulate donor genome with the structural variants
  - generate reads donor genome
  - map donor reads back to reference genome
