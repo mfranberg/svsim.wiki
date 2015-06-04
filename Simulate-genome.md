@@ -8,3 +8,10 @@ The most simple way to run this command is
 
 This will generate a 1000bp genome in fasta format with one contig named '1' in ```path/to/outfile.fa```.
 Each type of nucleotide (A,C,G,T) will have the same probability of beeing choosen for each position.
+
+## Controlling distribution of nucleotides
+
+The distribution of the nucleotides can be controlled with the flag ```-p/--probabilities```.
+This flag takes four floats and the sum must equal to 1. 
+**Example** 
+```svsim simulate_genome path/to/outfile.fa -p 0.2 0.1 0.5 0.2```
