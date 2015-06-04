@@ -30,12 +30,12 @@ On the command line one gives the name of the contigs with flag ```-c/--contig``
 Will generate a genome with contigs '1' and '2' of lengths 1000 and 500.
 
 ### File
-Create a tabseparated file with ```contig_name\tcontig_length``` like:  
+Create a tab separated file with ```contig_name    contig_length``` like:  
 ```
 $cat contigs.tsv
-1\t1000
-2\t500
-3\t2000
+1    1000
+2    500
+3    2000
 ```
 and run 
 
