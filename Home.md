@@ -3,7 +3,7 @@ Welcome to the svsim wiki!
 **svsim** is a small package to simulate structural variations in NGS data.
 ## Workflow
  
- - simulate a reference genome
+ - [simulate a reference genome](https://github.com/mfranberg/svsim/wiki/Simulate-genome)
  - specify structural variations in a bed like format (see [specifying structural variations]())
  - simulate donor genome with the structural variants
  - generate reads donor genome
