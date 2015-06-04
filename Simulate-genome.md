@@ -37,5 +37,5 @@ $cat contigs.tsv
 2    500
 3    2000
 ```
-and run 
+and run ```svsim simulate_genome examples/test.fa --contig_file contigs.tsv```.
 
