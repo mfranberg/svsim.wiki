@@ -8,8 +8,9 @@ The most simple way to run this command is
 
 This will generate a 1000bp genome in fasta format with one contig named '1' in ```path/to/outfile.fa```.
 Each type of nucleotide (A,C,G,T) will have the same probability of beeing choosen for each position.
-The first line of the fasta file describes the name of the contig and name of genome and looks like:
-```>1|dna:chromosome|chromosome:normal-genome:1:1:1000:1|REF```  
+The first line of the fasta file describes the name of the contig and name of genome and looks like:  
+
+>1|dna:chromosome|chromosome:normal-genome:1:1:1000:1|REF  
 
 ## Controlling distribution of nucleotides
 
