@@ -19,4 +19,13 @@ This flag takes four floats and the sum must equal to 1.
 **Example:**  
 ```svsim simulate_genome path/to/outfile.fa -p 0.2 0.1 0.5 0.2```
 
-## 
+## Simulating multiple contigs
+
+There are two ways to simulate multiple contigs, from the command line or from a tab separated file.
+
+### Command line
+On the command line one gives the name of the contigs with flag ```-c/--contig``` and the length of the contigs with flag ```-l/--contig_length```.  
+**Example**  
+```svsim simulate_genome examples/test.fa -c 1 -c 2 -l 1000 -l 500```  
+Will generate a genome with contigs '1' and '2' of lengths 1000 and 500.
+
