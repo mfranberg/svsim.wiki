@@ -29,3 +29,13 @@ On the command line one gives the name of the contigs with flag ```-c/--contig``
 ```svsim simulate_genome examples/test.fa -c 1 -c 2 -l 1000 -l 500```  
 Will generate a genome with contigs '1' and '2' of lengths 1000 and 500.
 
+### File
+Create a tabseparated file with ```contig_name\tcontig_length``` like:  
+```
+$cat contigs.tsv
+1\t1000
+2\t500
+3\t2000
+```
+and run 
+
